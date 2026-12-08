@@ -1,0 +1,15 @@
+{
+  "data/dataset_1.json": "ab05ac0ab89945cdc69aa4d95586e7b934518225",
+  "data/dataset_2.json": "5b5310bc2a4d8328364360cbd6965cddfaacf265",
+  "data/dataset_3.json": "1952fdaf572d8e6928f548dfe149ee2876b3e64f",
+  "data/dataset_4.json": "0eac00da49542eb54c2f12e5e15dac8dcd7b298b",
+  "entitymatching/prod1_to_prod2_test.csv": "df98f3173a6e17a0c3fa290e48be0b197e3c5feb",
+  "entitymatching/prod1_to_prod2_train.csv": "036703daea74f736006c216bfd4dc9413c1b1998",
+  "entitymatching/prod1_to_prod2_val.csv": "314998b560e1c85324413e604144049dba068652",
+  "entitymatching/prod1_to_prod3_test.csv": "83018664917ed7052eec70588dedcc0134f03a8a",
+  "entitymatching/prod1_to_prod3_train.csv": "32621b0377c3eae60d86abe436291cd8004413d9",
+  "entitymatching/prod1_to_prod3_val.csv": "1cd17f42ade280d0f581c2d000c4144496c4e899",
+  "entitymatching/prod1_to_prod4_test.csv": "a17b4e903ec5530bc5bb9c2da3241c5ed3aaa9ca",
+  "entitymatching/prod1_to_prod4_train.csv": "e394d6c1520e2316c98c20fcd7e3a482f50118b8",
+  "entitymatching/prod1_to_prod4_val.csv": "2de105213aa1e37fe3e1bce019f758a5fd2d1972"
+}
